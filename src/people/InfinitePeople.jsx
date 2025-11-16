@@ -24,7 +24,7 @@ export function InfinitePeople() {
   });
 
   if (isLoading) return <div className="loading">Loading...</div>;
-  if (isError) return <div className="loading">Error! {error.toString()}</div>;
+  if (isError) return <div>Error! {error.toString()}</div>;
 
   return (
     <>
